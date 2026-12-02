@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "CARE-Diabetes: code for calibration, uncertainty and transportability of machine-learning models for detecting diabetes in Bangladeshi adults"
+version: 1.0.0
+date-released: 2026-12-02
+repository-code: "https://github.com/NafizNoyon/CARE-Diabetes"
+type: software
+authors:
+  - family-names: Akondo
+    given-names: Md. Nafiz
+    affiliation: American International University-Bangladesh (AIUB)
+    orcid: "https://orcid.org/0009-0007-7956-4173"
+  - family-names: Sarkar
+    given-names: Md. Shizan
+    affiliation: American International University-Bangladesh (AIUB)
+    orcid: "https://orcid.org/0009-0004-6082-2927"
+  - family-names: Mahmud
+    given-names: Mirza Asif
+    affiliation: American International University-Bangladesh (AIUB)
+    orcid: "https://orcid.org/0009-0006-6947-4003"
+  - family-names: Rahman
+    given-names: Mahfujur
+    affiliation: American International University-Bangladesh (AIUB)
+    orcid: "https://orcid.org/0000-0002-3245-8767"
+  - family-names: Gomes
+    given-names: Dipta
+    affiliation: American International University-Bangladesh (AIUB)
+    orcid: "https://orcid.org/0000-0003-3019-6051"
+keywords:
+  - diabetes
+  - machine learning
+  - calibration
+  - conformal prediction
+  - external validation
+  - Bangladesh
