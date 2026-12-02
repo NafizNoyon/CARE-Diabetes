@@ -1,0 +1,37 @@
+# ---- Data: never commit any dataset ----
+# DiaBD and NHANES are public but are downloaded from their sources.
+# BDHS (DHS Program) data must NOT be redistributed under the DHS terms of use.
+data/
+*.csv
+*.xpt
+*.XPT
+*.dta
+*.DTA
+*.zip
+*.ZIP
+*.sav
+*.sas7bdat
+*.dat
+
+# ---- Outputs and trained models ----
+CARE_Diabetes_v2/
+outputs/
+results/
+figures/
+models/
+*.pkl
+*.joblib
+*.keras
+*.h5
+*.cbm
+
+# ---- Python / Jupyter / editors ----
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.vscode/
+.DS_Store
+Thumbs.db
